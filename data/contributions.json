@@ -1,8 +1,8 @@
 {
   "username": "JainamKhara",
-  "total": 502,
+  "total": 503,
   "current_streak": 19,
-  "longest_streak": 24,
+  "longest_streak": 23,
   "best_day": {
     "date": "2026-01-01",
     "count": 19,
@@ -536,8 +536,8 @@
     },
     {
       "date": "2026-11-30",
-      "count": 0,
-      "level": 0
+      "count": 1,
+      "level": 1
     },
     {
       "date": "2025-12-02",
@@ -800,6 +800,11 @@
       "level": 1
     },
     {
+      "date": "2026-12-01",
+      "count": 0,
+      "level": 0
+    },
+    {
       "date": "2025-12-03",
       "count": 0,
       "level": 0
@@ -1058,6 +1063,11 @@
       "date": "2026-11-25",
       "count": 1,
       "level": 1
+    },
+    {
+      "date": "2026-12-02",
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2025-12-04",
